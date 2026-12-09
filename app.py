@@ -14,8 +14,12 @@ PROFILE = {
         {"label": "GitHub", "url": "https://github.com/chalkie11"},
     ],
     "personal_stuff": [
-            {"label": "Travel Map", "url": "https://umap.openstreetmap.fr/en/map/travels_1380613?scaleControl=false&miniMap=false&scrollWheelZoom=true&zoomControl=true&editMode=disabled&moreControl=true&searchControl=null&tilelayersControl=null&embedControl=null&datalayersControl=true&onLoadPanel=none&captionBar=false&captionMenus=true#2.32/32.389020/-67.624919"},
-            {"label": "Sailing Blog", "url": "https://www.polarsteps.com/notaurius"},
+            {"label": "Travel Map",
+             "text": "I try to keep a log of places I've travelled.",
+             "url": "https://umap.openstreetmap.fr/en/map/travels_1380613?scaleControl=false&miniMap=false&scrollWheelZoom=true&zoomControl=true&editMode=disabled&moreControl=true&searchControl=null&tilelayersControl=null&embedControl=null&datalayersControl=true&onLoadPanel=none&captionBar=false&captionMenus=true#2.32/32.389020/-67.624919"},
+            {"label": "Sailing Blog",
+             "text": "A diary of our longer trips on Notaurius. Shorter trips are <a href='https://dashboard.seapeopleapp.com/@Notaurius' target='_blank' rel='noopener noreferrer'>here.</a>",
+             "url": "https://www.polarsteps.com/notaurius"},
     ],
 }
 

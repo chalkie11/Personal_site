@@ -15,6 +15,10 @@
 <p>{% for l in links %}<a href="{{ l.url }}" target="_blank" rel="noopener noreferrer">{{ l.label }}</a> {% endfor %}</p>
 
 <h2>Other stuff</h2>
-<p>{% for l in personal_stuff %}<a href="{{ l.url }}" target="_blank" rel="noopener noreferrer">{{ l.label }}</a> {% endfor %}</p>
+<ul>
+  {% for l in personal_stuff %}
+  <li><strong><a href="{{ l.url }}" target="_blank" rel="noopener noreferrer">{{ l.label }}</a></strong>: {{ l.text|safe }}</li>
+  {% endfor %}
+</ul>
 
 {% endblock %}
