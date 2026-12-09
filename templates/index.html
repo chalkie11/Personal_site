@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ name }}</h1>
+<p class="tagline">{{ tagline }}</p>
+<p>{{ about }}</p>
+
+<h2>Projects</h2>
+<ul>
+  {% for p in projects %}
+  <li><strong>{{ p.title }}</strong>: {{ p.text }}</li>
+  {% endfor %}
+</ul>
+
+{% if links %}
+<p>{% for l in links %}<a href="{{ l.url }}">{{ l.label }}</a> {% endfor %}</p>
+{% endif %}
+{% endblock %}
