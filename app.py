@@ -10,7 +10,12 @@ PROFILE = {
         {"title": "Test", "text": "In progress."},
     ],
     "links": [
+        {"label": "LinkedIn", "url": "https://www.linkedin.com/in/alexchalk1/"},
         {"label": "GitHub", "url": "https://github.com/chalkie11"},
+    ],
+    "personal_stuff": [
+            {"label": "Travel Map", "url": "https://umap.openstreetmap.fr/en/map/travels_1380613?scaleControl=false&miniMap=false&scrollWheelZoom=true&zoomControl=true&editMode=disabled&moreControl=true&searchControl=null&tilelayersControl=null&embedControl=null&datalayersControl=true&onLoadPanel=none&captionBar=false&captionMenus=true#2.32/32.389020/-67.624919"},
+            {"label": "Sailing Blog", "url": "https://www.polarsteps.com/notaurius"},
     ],
 }
 
