@@ -2,16 +2,15 @@ from flask import Flask, render_template
 
 app = Flask(__name__)
 
-# Edit your content here
 PROFILE = {
     "name": "Alex Chalk",
     "tagline": "Data science and cyber security",
-    "about": "I work with data and security, and use this site to learn new things.",
+    "about": "I work with data and security.",
     "projects": [
-        {"title": "Phishing URL classifier", "text": "In progress."},
+        {"title": "Test", "text": "In progress."},
     ],
     "links": [
-        # {"label": "GitHub", "url": "https://github.com/your-username"},
+        {"label": "GitHub", "url": "https://github.com/chalkie11"},
     ],
 }
 
